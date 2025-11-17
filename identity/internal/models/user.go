@@ -24,10 +24,11 @@ type UserRole struct {
 }
 
 type RegisterRequest struct {
-	Username  string `json:"username" binding:"required"`
-	Password  string `json:"password" binding:"required,min=6"`
-	FirstName string `json:"firstname" binding:"required"`
-	LastName  string `json:"lastname" binding:"required"`
+	Username    string `json:"username" binding:"required"`
+	Password    string `json:"password" binding:"required,min=6"`
+	FirstName   string `json:"firstname" binding:"required"`
+	LastName    string `json:"lastname" binding:"required"`
+	PhoneNumber string `json:"PhoneNumber" binding:"required"`
 }
 
 type LoginRequest struct {
